@@ -19,10 +19,10 @@ curl -X GET \
 
 # APIs
 
-## Get customers
+## Get customer
 ```
 curl -X GET \
-  http://localhost:8080/customers-service/api/customers \
+  http://localhost:8080/customers-service/api/customers/1 \
   -H 'cache-control: no-cache' \
   -H 'content-type: application/json'
 ...
@@ -33,21 +33,7 @@ curl -X GET \
         "name": "elon",
         "surname": "musk",
         "balance": 0,
-        "accounts": null
-    },
-    {
-        "id": 2,
-        "name": "nicola",
-        "surname": "tesla",
-        "balance": 0,
-        "accounts": null
-    },
-    {
-        "id": 3,
-        "name": "isaac",
-        "surname": "newton",
-        "balance": 0,
-        "accounts": null
+        "accounts": []
     }
 ]
 
