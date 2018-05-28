@@ -1,3 +1,13 @@
+# Components
+System has 3 micro-services, 1 reverse-proxy ( gateway ), 1 service discovery and a messaging-queue ( rabbit ) in our system. Each micro-service has its own database and does not share any data with other micro-services over database.
+
+- customers-service: Contains pre-defined customer base of just 3 people. This service only preserves basic customer information like name, surname etc.  
+- accounts-service: Accounts are persisted on accounts-service with related customer's id. I also keep `initialCredit` for each account.
+- transactions-service: Transactions persisted on transactions-service with customerId and accountId. Transaction service also has a `transactions-summaries` resource that returns calculated total balance for each customer-id. Each transaction has a field named `direction` which shows whether transaction is incoming or outgoing.
+
+
+
+
 ```
                                api-call
                                   |
