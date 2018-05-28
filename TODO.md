@@ -1,1 +1,4 @@
-SADAD
+- Add pagination to endpoints
+- Do not fetch all transactions for account just get first N transactions to keep API safe. Users can use transactions api directly to fetch all transactions for given account.
+- Not all endpoints are implemented on each service; delete, update, get(multiple) endpoints should be implemented.
+- Exception handlers catch exceptions and returns suitable HTTP response code but error messages should be improved.
